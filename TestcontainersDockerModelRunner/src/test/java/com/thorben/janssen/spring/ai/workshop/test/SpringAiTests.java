@@ -40,7 +40,7 @@ class SpringAiTests {
 
 	@Test
 	void testRelevancy() {
-        var question = "Tell me something about the solar system";
+        var question = "Describe the solar system in 2 sentences.";
         var response = chatController.chat(question).collect(Collectors.joining()).block();
         logger.info("LLM Response: "+response);
 
